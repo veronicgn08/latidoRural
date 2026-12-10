@@ -37,6 +37,7 @@ section{padding:48px 0}
 .card ul{padding-left:1.2em;margin:0 0 1em}
 .price{margin-top:auto;font:800 1.5rem Fraunces,Georgia,serif;color:var(--plum)}
 .price small{font:600 .9rem "Nunito Sans",sans-serif;color:var(--mute)}
+.kitnote{margin:6px 0 0;font-size:.9rem;color:var(--mute)}
 .band{background:var(--tint);border-block:1px solid var(--line)}
 .steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
 .steps li{counter-increment:s;background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:18px 18px 18px 64px;position:relative}
