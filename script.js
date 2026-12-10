@@ -1,4 +1,4 @@
-const BRAND="Latido Rural";
+const BRAND="A un latido de ti";
 document.querySelectorAll("[data-brand]").forEach(e=>e.textContent=BRAND);
 document.title=BRAND+" · Prototipo";
 const root=document.documentElement,eur=v=>v.toLocaleString("es-ES",{minimumFractionDigits:2,maximumFractionDigits:2})+" €";

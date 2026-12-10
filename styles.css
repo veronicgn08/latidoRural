@@ -1,7 +1,7 @@
-:root{--bg:#fffafc;--surf:#fff;--tint:#fdeef4;--ink:#2e1238;--mute:#5d4a66;--plum:#4a1259;--pink:#c4245f;--orchid:#8a2fa6;--line:#ecd3e0;--fs:16px;
+:root{--bg:#fffcfb;--surf:#fff;--tint:#eef2e6;--ink:#2b3326;--mute:#55604e;--plum:#3f5133;--pink:#c2476a;--orchid:#5f7a4b;--line:#d9e2cc;--btn:#c2476a;--btni:#fff;--fs:16px;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b0f21;--surf:#271430;--tint:#33173d;--ink:#f8ecf5;--mute:#cbb5d3;--plum:#f1c9ff;--pink:#ff7aa8;--orchid:#d79af0;--line:#4a2a57;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#1b0f21;--surf:#271430;--tint:#33173d;--ink:#f8ecf5;--mute:#cbb5d3;--plum:#f1c9ff;--pink:#ff7aa8;--orchid:#d79af0;--line:#4a2a57;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#172015;--surf:#1f2a1c;--tint:#263322;--ink:#f1f5ec;--mute:#bccab0;--plum:#cfe3b8;--pink:#ff9fb5;--orchid:#b5d296;--line:#36472f;--btn:#ff9fb5;--btni:#2b1219;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#172015;--surf:#1f2a1c;--tint:#263322;--ink:#f1f5ec;--mute:#bccab0;--plum:#cfe3b8;--pink:#ff9fb5;--orchid:#b5d296;--line:#36472f;--btn:#ff9fb5;--btni:#2b1219;color-scheme:dark}
 html{font-size:var(--fs);scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1.125rem/1.6 "Nunito Sans",system-ui,sans-serif}
@@ -19,7 +19,7 @@ header .wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top
 nav{display:flex;gap:4px 16px;flex-wrap:wrap;margin-left:auto;align-items:center}
 nav a{color:var(--ink);text-decoration:none;font-weight:600;padding:6px 2px}
 nav a:hover{color:var(--pink)}
-.btn{display:inline-block;background:var(--pink);color:#fff;border:0;border-radius:999px;padding:12px 24px;font:800 1rem "Nunito Sans",sans-serif;cursor:pointer;text-decoration:none}
+.btn{display:inline-block;background:var(--btn);color:var(--btni);border:0;border-radius:999px;padding:12px 24px;font:800 1rem "Nunito Sans",sans-serif;cursor:pointer;text-decoration:none}
 .btn:hover{filter:brightness(1.08)}
 .btn.alt{background:transparent;color:var(--plum);border:2px solid var(--plum)}
 .tools button{background:var(--tint);color:var(--plum);border:1px solid var(--line);border-radius:8px;padding:4px 10px;font:800 .9rem "Nunito Sans",sans-serif;cursor:pointer}
@@ -37,6 +37,11 @@ section{padding:48px 0}
 .card ul{padding-left:1.2em;margin:0 0 1em}
 .price{margin-top:auto;font:800 1.5rem Fraunces,Georgia,serif;color:var(--plum)}
 .price small{font:600 .9rem "Nunito Sans",sans-serif;color:var(--mute)}
+.brand img{height:46px;width:auto;background:#fff;border-radius:10px;padding:2px 6px;display:block}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.herogrid{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:center}
+.logocard{background:#fff;border-radius:22px;padding:12px;border:1px solid var(--line)}
+.logocard img{display:block;width:100%;height:auto;border-radius:14px}
 .kitnote{margin:6px 0 0;font-size:.9rem;color:var(--mute)}
 .band{background:var(--tint);border-block:1px solid var(--line)}
 .steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
