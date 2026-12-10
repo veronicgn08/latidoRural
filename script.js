@@ -7,7 +7,7 @@ document.getElementById("tm").textContent=eur(m);document.getElementById("to").t
 document.getElementById("cuotas").textContent=o===149.9?"Puedes pagar el Kit Básico en 3 cuotas de unos 50 €.":""}
 document.querySelectorAll(".opt input,#kit").forEach(c=>c.addEventListener("change",calc));
 let size=0;
-function setSize(n){root.style.setProperty("--fs",(18+n*3)+"px")}
+function setSize(n){root.style.setProperty("--fs",(16+n*3)+"px");document.getElementById("fs").textContent=["Letra: normal","Letra: grande","Letra: muy grande"][n]}
 try{size=+localStorage.getItem("lr-size")||0;const th=localStorage.getItem("lr-theme");if(th)root.dataset.theme=th}catch(e){}
 setSize(size);
 document.getElementById("fs").onclick=()=>{size=(size+1)%3;setSize(size);try{localStorage.setItem("lr-size",size)}catch(e){}};
