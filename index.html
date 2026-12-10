@@ -1,246 +1,97 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Latido Rural — Servicios de cercanía para nuestros pueblos</title>
-    <link rel="stylesheet" href="css/estilos.css">
+<meta charset="utf-8">
+<title>Latido Rural · Prototipo</title>
+<meta name="claude:search" content="Prototipo de página web de Latido Rural, una empresa ficticia de un proyecto de clase que ofrece tres servicios a personas mayores de pueblos de Soria: formación digital, sensores para el hogar y videollamadas con la familia. Incluye calculadora de precios, preguntas frecuentes y formulario de contacto de ejemplo. Estilo cálido en tonos rosa y morado.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<header><div class="wrap">
+<a class="brand" href="#inicio" aria-label="Ir al inicio">
+<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 30C5 21 3 14 3 10.5A7 7 0 0 1 17 8a7 7 0 0 1 14 2.5C31 14 29 21 17 30Z" fill="#c4245f"/><path d="M7 17h6l2-4 3 8 2-4h7" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<span data-brand>Latido Rural</span></a>
+<nav aria-label="Principal">
+<a href="#servicios">Servicios</a><a href="#como">Cómo funciona</a><a href="#precios">Precios</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a>
+<span class="tools"><button id="fs" type="button" aria-label="Aumentar tamaño de letra">Letra A+</button> <button id="th" type="button" aria-label="Cambiar modo claro u oscuro">Modo</button></span>
+</nav></div></header>
 
-    <!-- Cabecera principal -->
-    <header class="cabecera">
-        <div class="contenedor cabecera-contenido">
-            <div class="marca">
-                <span class="insignia">Producto Mínimo Viable · Cercanía y Confianza</span>
-                <h1>Latido Rural</h1>
-                <p class="subtitulo">
-                    Acompañamiento tecnológico, hogar conectado y cuidado de viviendas en el entorno rural. 
-                    Soluciones prácticas, humanas y sin complicaciones.
-                </p>
-                <div class="acciones-hero">
-                    <a href="#servicios" class="boton boton-primario">Ver nuestros 3 servicios</a>
-                    <a href="#contacto" class="boton boton-secundario">Solicitar información</a>
-                </div>
-            </div>
+<main>
+<section class="hero" id="inicio"><div class="wrap">
+<h1>Porque la distancia nunca deberá separar los corazones.</h1>
+<p class="lead">Formación, seguridad en casa y compañía para las personas mayores de los pueblos de Soria. Vamos hasta tu municipio, con paciencia y a tu ritmo.</p>
+<div class="cta"><a class="btn" href="#contacto">Pedir información</a><a class="btn alt" href="#servicios">Ver los tres servicios</a></div>
+<svg class="pulse" viewBox="0 0 1000 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40H300l20-6 20 6h60l15-30 25 58 25-46 15 18h120l20-6 20 6H1000" vector-effect="non-scaling-stroke"/></svg>
+</div></section>
 
-            <!-- Ilustración SVG integrada -->
-            <div class="hero-ilustracion" aria-hidden="true">
-                <svg viewBox="0 0 320 260" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect width="320" height="260" rx="24" fill="#E8EFEA"/>
-                    <circle cx="245" cy="62" r="28" fill="#F2B84B"/>
-                    <path d="M0 195C65 165 130 175 190 190C240 202 285 185 320 170V260H0V195Z" fill="#52796F"/>
-                    <path d="M0 215C85 195 165 210 245 200C280 195 305 202 320 208V260H0V215Z" fill="#2F5233"/>
-                    <!-- Casa rural -->
-                    <path d="M95 135L160 85L225 135V195H95V135Z" fill="#FFFDF9"/>
-                    <path d="M82 138L160 76L238 138" stroke="#8C5A3C" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-                    <rect x="145" y="148" width="30" height="47" rx="4" fill="#8C5A3C"/>
-                    <rect x="112" y="142" width="22" height="22" rx="4" fill="#A3C4BC"/>
-                    <rect x="186" y="142" width="22" height="22" rx="4" fill="#A3C4BC"/>
-                    <!-- Ondas de conexión -->
-                    <path d="M144 58C153 50 167 50 176 58" stroke="#2F5233" stroke-width="5" stroke-linecap="round"/>
-                    <path d="M134 46C149 33 171 33 186 46" stroke="#2F5233" stroke-width="5" stroke-linecap="round"/>
-                </svg>
-            </div>
-        </div>
-    </header>
+<section id="servicios"><div class="wrap">
+<h2>Tres servicios, una misma forma de cuidar</h2>
+<p>Puedes contratar uno solo o combinarlos. Si lo paga la familia, hay planes con más seguimiento a distancia.</p>
+<div class="grid">
+<article class="card"><span class="tag">Formación presencial</span><h3>Mayores Digitales</h3>
+<p>Aprende a usar el móvil y a hacer gestiones del día a día sin depender de nadie.</p>
+<ul><li>Talleres en grupo pequeño o sesiones individuales</li><li>Materiales con letra grande</li><li>Cómo reconocer un fraude</li><li>Sesiones de refuerzo y guías de consulta</li></ul>
+<div class="price">34 €<small> / mes</small></div></article>
+<article class="card"><span class="tag">Seguridad en casa</span><h3>Hogar Conectado</h3>
+<p>Sensores sencillos que avisan a tus contactos si algo no va bien en casa.</p>
+<ul><li>Visita, instalación y formación de uso</li><li>Avisos solo a las personas que tú autorices</li><li>Revisiones y asistencia técnica</li><li>Plan completo: si nadie responde, se avisa al 112 y una auxiliar acude</li></ul>
+<div class="price">249,90 €<small> kit inicial</small></div></article>
+<article class="card"><span class="tag">Compañía y familia</span><h3>Casa Viva</h3>
+<p>Videollamadas fáciles para hablar con los tuyos sin complicaciones.</p>
+<ul><li>Agenda de contactos preparada por nosotros</li><li>Formación también para tus familiares</li><li>Tú decides con quién compartes información</li><li>Soporte y seguimiento</li></ul>
+<div class="price">19,90 €<small> / mes</small></div></article>
+</div></div></section>
 
-    <!-- Sección de los 3 servicios -->
-    <main id="servicios" class="contenedor seccion">
-        <div class="encabezado-seccion">
-            <h2>Nuestros 3 servicios esenciales</h2>
-            <p>Elige el área en la que necesitas apoyo y descubre las modalidades disponibles.</p>
-        </div>
+<section class="band" id="como"><div class="wrap">
+<h2>Así empezamos contigo</h2>
+<ol class="steps">
+<li><strong>Nos conocemos.</strong> Charla en tu pueblo o visita a casa, sin compromiso.</li>
+<li><strong>Elegimos juntos.</strong> Tú nos cuentas qué necesitas y nosotros nos adaptamos.</li>
+<li><strong>Lo ponemos en marcha.</strong> Formación o instalación, con calma y a tu ritmo.</li>
+<li><strong>Seguimos a tu lado.</strong> Revisiones, dudas por teléfono y visitas periódicas.</li>
+</ol></div></section>
 
-        <div class="rejilla-servicios">
+<section id="precios"><div class="wrap">
+<h2>Calcula tu plan</h2>
+<p>Marca los servicios que te interesan. Son precios orientativos de este prototipo.</p>
+<div class="calc">
+<div>
+<label class="opt"><input type="checkbox" data-m="34" data-o="0"><span><strong>Mayores Digitales</strong><br>34 € al mes</span></label>
+<label class="opt"><input type="checkbox" data-m="0" data-o="249.9"><span><strong>Hogar Conectado</strong><br>Kit inicial de 249,90 €, con instalación y formación</span></label>
+<label class="opt"><input type="checkbox" data-m="19.9" data-o="0"><span><strong>Casa Viva</strong><br>19,90 € al mes</span></label>
+</div>
+<div class="total" aria-live="polite"><p style="margin:0">Cuota mensual</p><div class="n" id="tm">0,00 €</div><p style="margin:12px 0 0">Pago único inicial</p><div class="n" id="to">0,00 €</div></div>
+</div></div></section>
 
-            <!-- SERVICIO 1: Mayores Digitales -->
-            <article class="tarjeta-servicio">
-                <div class="tarjeta-icono" aria-hidden="true">
-                    <svg viewBox="0 0 48 48" fill="none">
-                        <rect width="48" height="48" rx="12" fill="#E3EDE6"/>
-                        <rect x="15" y="9" width="18" height="30" rx="3" stroke="#2F5233" stroke-width="3"/>
-                        <circle cx="24" cy="33" r="1.8" fill="#2F5233"/>
-                    </svg>
-                </div>
-                <h3>1. Mayores Digitales</h3>
-                <p class="descripcion-servicio">
-                    Formación y acompañamiento cercano para perder el miedo al móvil, al ordenador y a las gestiones diarias.
-                </p>
+<section class="band" id="preguntas"><div class="wrap">
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Tengo que saber algo de tecnología?</summary><p>No. Empezamos desde cero, con ejercicios sencillos y el tiempo que haga falta.</p></details>
+<details><summary>¿Vais a mi pueblo?</summary><p>Sí. Damos las charlas y talleres en tu municipio, en el ayuntamiento o en un local cercano, y también visitamos tu casa si lo prefieres.</p></details>
+<details><summary>¿Quién ve mis datos?</summary><p>Solo las personas que tú autorices. Cumplimos la ley de protección de datos y te explicamos todo con claridad antes de contratar.</p></details>
+<details><summary>¿Hogar Conectado sustituye al 112?</summary><p>No. Es un apoyo para avisar antes y mejor, pero no sustituye a los servicios de emergencia.</p></details>
+<details><summary>¿Puede pagarlo mi familia?</summary><p>Sí. Hay planes pensados para que los familiares los contraten y reciban informes de seguimiento.</p></details>
+</div></section>
 
-                <div class="bloque-detalle">
-                    <h4>Opciones / Modalidades:</h4>
-                    <ul class="lista-opciones">
-                        <li><strong>Sesiones individuales a domicilio:</strong> atención 1 a 1 adaptada a su ritmo.</li>
-                        <li><strong>Talleres grupales en el pueblo:</strong> grupos reducidos y prácticos.</li>
-                        <li><strong>Bono de acompañamiento continuo:</strong> soporte mensual para dudas puntuales.</li>
-                    </ul>
-                </div>
+<section id="contacto"><div class="wrap">
+<h2>Cuéntanos qué necesitas</h2>
+<p>Te llamamos nosotros. Este formulario es de ejemplo y no envía datos.</p>
+<form id="cf" novalidate>
+<label>Nombre<input type="text" id="n" autocomplete="name"></label>
+<label>Teléfono<input type="tel" id="t" autocomplete="tel"></label>
+<label>Servicio que te interesa<select id="s"><option>Mayores Digitales</option><option>Hogar Conectado</option><option>Casa Viva</option><option>Todavía no lo sé</option></select></label>
+<label>¿Quién contrata?<select id="q"><option>Yo mismo/a</option><option>Un familiar</option><option>Un ayuntamiento o asociación</option></select></label>
+<div><button class="btn" type="submit">Pedir que me llamen</button></div>
+<div id="msg" role="status"></div>
+</form></div></section>
+</main>
 
-                <div class="bloque-detalle">
-                    <h4>¿Qué incluye?</h4>
-                    <ul class="lista-incluye">
-                        <li>Citas médicas online, carpeta ciudadana y banca básica.</li>
-                        <li>Videollamadas, WhatsApp y envío de fotos con la familia.</li>
-                        <li>Prevención de estafas, SMS falsos y seguridad básica.</li>
-                        <li>Guías impresas paso a paso con letra grande.</li>
-                    </ul>
-                </div>
+<footer><div class="wrap">
+<p><strong data-brand>Latido Rural</strong> · Prototipo de producto mínimo viable (PMV) del proyecto de empresa de IPE-II, IES Virgen del Espino. El nombre, los precios y los textos pueden cambiar.</p>
+</div></footer>
 
-                <button type="button" class="boton boton-tarjeta" data-servicio="Mayores Digitales">
-                    Solicitar Mayores Digitales
-                </button>
-            </article>
-
-            <!-- SERVICIO 2: Hogar Conectado -->
-            <article class="tarjeta-servicio">
-                <div class="tarjeta-icono" aria-hidden="true">
-                    <svg viewBox="0 0 48 48" fill="none">
-                        <rect width="48" height="48" rx="12" fill="#F6EBD9"/>
-                        <path d="M12 24L24 14L36 24" stroke="#8C5A3C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-                        <path d="M16 22V35H32V22" stroke="#8C5A3C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-                        <circle cx="24" cy="27" r="3" fill="#D9822B"/>
-                    </svg>
-                </div>
-                <h3>2. Hogar Conectado</h3>
-                <p class="descripcion-servicio">
-                    Adaptamos la vivienda rural con tecnología sencilla para ganar comodidad, ahorro y tranquilidad familiar.
-                </p>
-
-                <div class="bloque-detalle">
-                    <h4>Opciones / Modalidades:</h4>
-                    <ul class="lista-opciones">
-                        <li><strong>Pack Conectividad Esencial:</strong> mejora de Wi-Fi y puesta a punto.</li>
-                        <li><strong>Pack Tranquilidad y Confort:</strong> sensores, alertas y control fácil.</li>
-                    </ul>
-                </div>
-
-                <div class="bloque-detalle">
-                    <h4>¿Qué incluye?</h4>
-                    <ul class="lista-incluye">
-                        <li>Instalación y ampliación de cobertura Wi-Fi en toda la casa.</li>
-                        <li>Asistentes de voz configurados para llamadas y recordatorios.</li>
-                        <li>Sensores de humo/agua, enchufes inteligentes y cámaras exteriores.</li>
-                        <li>Instalación llave en mano y explicación práctica sin tecnicismos.</li>
-                    </ul>
-                </div>
-
-                <button type="button" class="boton boton-tarjeta" data-servicio="Hogar Conectado">
-                    Solicitar Hogar Conectado
-                </button>
-            </article>
-
-            <!-- SERVICIO 3: Casa Viva -->
-            <article class="tarjeta-servicio">
-                <div class="tarjeta-icono" aria-hidden="true">
-                    <svg viewBox="0 0 48 48" fill="none">
-                        <rect width="48" height="48" rx="12" fill="#E3EDE6"/>
-                        <path d="M24 36V22" stroke="#2F5233" stroke-width="3" stroke-linecap="round"/>
-                        <path d="M24 24C18 24 14 20 14 14C20 14 24 18 24 24Z" fill="#52796F"/>
-                        <path d="M24 21C30 21 34 17 34 11C28 11 24 15 24 21Z" fill="#2F5233"/>
-                    </svg>
-                </div>
-                <h3>3. Casa Viva</h3>
-                <p class="descripcion-servicio">
-                    Cuidado, mantenimiento y revisión periódica de viviendas habituales o segundas residencias en el pueblo.
-                </p>
-
-                <div class="bloque-detalle">
-                    <h4>Opciones / Modalidades:</h4>
-                    <ul class="lista-opciones">
-                        <li><strong>Plan Mantenimiento Periódico:</strong> visitas quincenales o mensuales.</li>
-                        <li><strong>Plan Puesta a Punto Integral:</strong> preparación antes y después de estancias.</li>
-                    </ul>
-                </div>
-
-                <div class="bloque-detalle">
-                    <h4>¿Qué incluye?</h4>
-                    <ul class="lista-incluye">
-                        <li>Ventilación, revisión de humedades, suministros y buzón.</li>
-                        <li>Pequeño bricolaje, limpieza básica y cuidado de patio o jardín.</li>
-                        <li>Encendido previo de calefacción y compra básica de llegada.</li>
-                        <li>Informe con fotografías tras cada visita para tu tranquilidad.</li>
-                    </ul>
-                </div>
-
-                <button type="button" class="boton boton-tarjeta" data-servicio="Casa Viva">
-                    Solicitar Casa Viva
-                </button>
-            </article>
-
-        </div>
-    </main>
-
-    <!-- Sección de contacto / solicitud -->
-    <section id="contacto" class="seccion-formulario">
-        <div class="contenedor contenedor-estrecho">
-            <div class="caja-formulario">
-                <h2>Solicita información o reserva tu visita</h2>
-                <p class="texto-ayuda">Déjanos tus datos y nos pondremos en contacto contigo sin compromiso.</p>
-
-                <form id="formularioSolicitud" action="#" method="post">
-                    <div class="campo">
-                        <label for="nombre">Nombre y apellidos:</label>
-                        <input type="text" id="nombre" name="nombre" placeholder="Ej. María García" required>
-                    </div>
-
-                    <div class="fila-doble">
-                        <div class="campo">
-                            <label for="telefono">Teléfono de contacto:</label>
-                            <input type="tel" id="telefono" name="telefono" placeholder="Ej. 600 123 456" required>
-                        </div>
-
-                        <div class="campo">
-                            <label for="pueblo">Pueblo / Localidad:</label>
-                            <input type="text" id="pueblo" name="pueblo" placeholder="Ej. Almazán" required>
-                        </div>
-                    </div>
-
-                    <div class="fila-doble">
-                        <div class="campo">
-                            <label for="servicio">Servicio de interés:</label>
-                            <select id="servicio" name="servicio" required>
-                                <option value="Mayores Digitales">Mayores Digitales</option>
-                                <option value="Hogar Conectado">Hogar Conectado</option>
-                                <option value="Casa Viva">Casa Viva</option>
-                            </select>
-                        </div>
-
-                        <div class="campo">
-                            <label for="modalidad">Modalidad preferida:</label>
-                            <select id="modalidad" name="modalidad" required>
-                                <option value="Sesiones individuales a domicilio">Sesiones individuales a domicilio</option>
-                                <option value="Talleres grupales en el pueblo">Talleres grupales en el pueblo</option>
-                                <option value="Bono de acompañamiento continuo">Bono de acompañamiento continuo</option>
-                            </select>
-                        </div>
-                    </div>
-
-                    <div class="campo">
-                        <label for="comentarios">¿En qué podemos ayudarte? (Opcional):</label>
-                        <textarea id="comentarios" name="comentarios" rows="3" placeholder="Cuéntanos brevemente qué necesitas..."></textarea>
-                    </div>
-
-                    <button type="submit" class="boton boton-primario boton-ancho">Enviar solicitud</button>
-                </form>
-
-                <!-- Mensaje oculto de confirmación -->
-                <div id="mensajeConfirmacion" class="mensaje-exito" style="display: none;">
-                    <h3>¡Solicitud recibida correctamente!</h3>
-                    <p id="detalleConfirmacion"></p>
-                    <button type="button" id="botonNuevaSolicitud" class="boton boton-secundario">Hacer otra consulta</button>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Pie de página -->
-    <footer class="pie">
-        <div class="contenedor">
-            <p><strong>Latido Rural</strong> · Tecnología humana y cuidado para nuestros pueblos.</p>
-        </div>
-    </footer>
-
-    <script src="js/app.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
